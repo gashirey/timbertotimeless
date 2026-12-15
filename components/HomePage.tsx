@@ -187,7 +187,7 @@ export default function HomePage() {
                 </tr>
                 <tr>
                   <td>Saturday</td>
-                  <td>8:00am – 12:00pm</td>
+                  <td>Closed</td>
                 </tr>
                 <tr>
                   <td>Sunday</td>
