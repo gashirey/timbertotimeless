@@ -8,8 +8,8 @@ export const site = {
   phoneHref: "tel:+14349870291",
   email: "timbertotimeless@gmail.com",
   emailHref: "mailto:timbertotimeless@gmail.com",
-  hours: "Monday – Saturday, 8:00am – 5:00pm",
-  hoursShort: "Mon–Sat, 8am–5pm",
+  hours: "Monday – Friday, 8:00am – 5:00pm. Saturday, 8:00am – 12:00pm.",
+  hoursShort: "Mon–Fri 8am–5pm · Sat 8am–12pm",
   closed: "Closed Sunday",
   serviceArea: "Central Virginia",
 } as const;
