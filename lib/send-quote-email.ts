@@ -34,7 +34,7 @@ export async function sendQuoteEmail(inquiry: QuoteInquiry): Promise<{
   const from =
     process.env.RESEND_FROM?.trim() ||
     `${site.name} <quotes@${site.domain}>`;
-  const to = process.env.QUOTE_TO?.trim() || site.email;
+  const to = process.env.QUOTE_TO?.trim() || site.quoteEmail;
   const { subject, text } = quoteMailCopy(inquiry);
 
   const res = await fetch("https://api.resend.com/emails", {

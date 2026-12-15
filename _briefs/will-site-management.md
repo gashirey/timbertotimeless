@@ -13,7 +13,7 @@ One page. It covers:
 - Phone, email, hours, and a quote form
 
 Phone on the site: **(434) 987-0291**  
-Email on the site: **timbertotimeless@gmail.com**  
+Email on the site: **will@timbertotimeless.com**  
 Area: Central Virginia
 
 Hours on the site right now:
@@ -29,15 +29,15 @@ Hours on the site right now:
 ## How a customer should reach you
 
 1. **Call or text (434) 987-0291.** This is the path that works today. The buttons on the site open the phone.
-2. **Email you directly** from their own mail app, using the email address on the site. That lands in the Gmail inbox for timbertotimeless@gmail.com.
+2. **Email you directly** from their own mail app, using the email address on the site. That lands in the inbox for will@timbertotimeless.com.
 3. **The quote form is not your inbox yet.** If someone fills it out on the live site, they get a message that it could not email you, and they are told to call or text. Do not wait on form messages. If a customer says they “sent it on the website,” ask them to call or text.
 
-When email from the form is turned on later, those messages will arrive in that same Gmail, with a subject like `Quote request — Finish Carpentry` or `Quote request — Custom Built-Ins`. Reply in Gmail as you normally would. You do not need a new mailbox.
+When email from the form is turned on later, those messages will arrive at **will@timbertotimeless.com**, with a subject like `Quote request — Finish Carpentry` or `Quote request — Custom Built-Ins`. Reply from that inbox as you normally would.
 
 ## What you do
 
 - Answer calls and texts to (434) 987-0291.
-- Check timbertotimeless@gmail.com for mail people send you directly.
+- Check will@timbertotimeless.com for mail people send you directly.
 - If the hours, phone, services, or wording on the site are wrong, tell George the exact change. He updates the site and it shows up at the same address.
 - If you want a photo of a finished piece on the site, send the photo and say where it should go.
 

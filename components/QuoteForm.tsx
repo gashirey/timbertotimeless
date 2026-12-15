@@ -115,7 +115,7 @@ export default function QuoteForm() {
       </button>
       {status === "error" ? <p className="form-status err">{error}</p> : null}
       <p className="form-note">
-        Sends to Will at {site.email}. Include a phone or email so he can
+        Sends to Will at {site.quoteEmail}. Include a phone or email so he can
         reply.
       </p>
     </form>
