@@ -139,7 +139,7 @@ export default function HomePage() {
           <div className="info-card">
             <h4>Hours</h4>
             <span className="val">
-              {site.hoursShort} · {site.closed}
+              {site.hoursShort}
             </span>
           </div>
         </div>
@@ -187,11 +187,11 @@ export default function HomePage() {
                 </tr>
                 <tr>
                   <td>Saturday</td>
-                  <td>Closed</td>
+                  <td>8:00am – 12:00pm</td>
                 </tr>
                 <tr>
                   <td>Sunday</td>
-                  <td>Closed</td>
+                  <td>8:00am – 12:00pm</td>
                 </tr>
               </tbody>
             </table>

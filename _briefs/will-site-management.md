@@ -21,8 +21,8 @@ Hours on the site right now:
 | Days | Hours |
 | --- | --- |
 | Monday – Friday | 8:00am – 5:00pm |
-| Saturday | Closed |
-| Sunday | Closed |
+| Saturday | 8:00am – 12:00pm |
+| Sunday | 8:00am – 12:00pm |
 
 `www.timbertotimeless.com` sends people to `timbertotimeless.com`. Same site.
 
