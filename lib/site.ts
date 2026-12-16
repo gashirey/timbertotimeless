@@ -9,8 +9,8 @@ export const site = {
   email: "will@timbertotimeless.com",
   emailHref: "mailto:will@timbertotimeless.com",
   quoteEmail: "will@timbertotimeless.com",
-  hours: "Monday – Friday, 8:00am – 5:00pm. Saturday and Sunday, 8:00am – 12:00pm.",
-  hoursShort: "Mon–Fri 8am–5pm · Sat–Sun 8am–12pm",
+  hours: "Monday – Saturday, 8:00am – 5:00pm. Closed Sunday.",
+  hoursShort: "Mon–Sat 8am–5pm",
   serviceArea: "Central Virginia",
 } as const;
 
