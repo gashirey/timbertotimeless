@@ -35,7 +35,7 @@ export default function Header() {
             <strong>{site.phone}</strong>
           </a>
           <a className="btn btn-primary" href="#contact">
-            Get a quote
+            Get a Free Quote
           </a>
           <button
             type="button"
