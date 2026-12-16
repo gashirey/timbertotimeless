@@ -1,12 +1,14 @@
 :root {
-  --cream: #f6efe4;
-  --cream-deep: #eae0ce;
-  --cream-white: #fbf6ee;
-  --rust: #9b401b;
-  --rust-dark: #7a3013;
-  --charcoal: #2a1d14;
-  --charcoal-soft: #3b2a1c;
-  --walnut: #6b5540;
+  --cream: #EFEFEB;
+  --cream-deep: #DFDFD8;
+  --cream-white: #F8F8F6;
+  --rust: #4F6475;
+  --rust-dark: #3C4D5A;
+  --charcoal: #22262A;
+  --charcoal-soft: #32383E;
+  --walnut: #66707A;
+  /* burnt orange from the logo, used as accent pops */
+  --pop: #983A14;
   --line: rgba(42, 29, 20, 0.14);
   --line-strong: rgba(42, 29, 20, 0.22);
   --band: var(--rust);
@@ -14,7 +16,7 @@
   --band-muted: rgba(251, 246, 238, 0.78);
   --band-line: rgba(251, 246, 238, 0.22);
   --band-label: var(--cream-deep);
-  --saw: var(--rust);
+  --saw: var(--pop);
   --maxw: 1080px;
   --gutter: 24px;
   --radius: 2px;
@@ -1065,4 +1067,26 @@ footer {
     grid-template-columns: 1fr;
     display: grid;
   }
+}
+
+
+/* Logo orange pops (main look: Slate & Maple + Orange) */
+.eyebrow,
+.hero h1 em,
+.step .num,
+.quote-card cite,
+.nav-links a:hover {
+  color: var(--pop);
+}
+header.site-header {
+  border-top-color: var(--pop);
+}
+.pull {
+  border-left-color: var(--pop);
+}
+.about-list li::before {
+  background: var(--pop);
+}
+.services .eyebrow {
+  color: #f2b08f;
 }
