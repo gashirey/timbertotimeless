@@ -182,16 +182,8 @@ export default function HomePage() {
             <table className="hours-table">
               <tbody>
                 <tr>
-                  <td>Monday – Friday</td>
+                  <td>Monday – Saturday</td>
                   <td>8:00am – 5:00pm</td>
-                </tr>
-                <tr>
-                  <td>Saturday</td>
-                  <td>8:00am – 12:00pm</td>
-                </tr>
-                <tr>
-                  <td>Sunday</td>
-                  <td>8:00am – 12:00pm</td>
                 </tr>
               </tbody>
             </table>
