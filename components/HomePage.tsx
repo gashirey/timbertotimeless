@@ -8,6 +8,10 @@ import {
   testimonials,
 } from "@/lib/site";
 
+const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/iuy6VfmPBphLDPfy8";
+const GOOGLE_MAPS_EMBED =
+  "https://www.google.com/maps?q=Timber+to+Timeless&ll=37.9687875,-78.3528634&z=9&output=embed";
+
 export default function HomePage() {
   return (
     <div id="top">
@@ -123,6 +127,43 @@ export default function HomePage() {
               </blockquote>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="find-us" className="find-us band">
+        <div className="wrap find-grid">
+          <div>
+            <p className="eyebrow">Find us on Google</p>
+            <h2>See our reviews and work on Google.</h2>
+            <p className="find-copy">
+              Serving {site.serviceArea}. Read what customers say, see photos
+              of finished projects, and leave a review of your own.
+            </p>
+            <a
+              className="btn btn-primary"
+              href={GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View us on Google Maps
+            </a>
+          </div>
+          <a
+            className="map-card"
+            href={GOOGLE_MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Timber to Timeless on Google Maps"
+          >
+            <iframe
+              src={GOOGLE_MAPS_EMBED}
+              title="Timber to Timeless on Google Maps"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              tabIndex={-1}
+            />
+            <span className="map-card-label">Open in Google Maps &rarr;</span>
+          </a>
         </div>
       </section>
 
